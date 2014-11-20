@@ -9,10 +9,10 @@ where to discuss about containers:
 
 ## Roadmap
 
-Breaking changes are indicated with **[⚠]**.
+Breaking changes are indicated with **⚠**.
 
-- **[⚠]** [change `CCIO`](../ccio_refactor)
-- Make something useful from `containers.thread` and `containers.lwt`
-  * remove random crazy stuff
-  * test `Lwt_actor` and improve it
-  * update/simplify/refactor `CCFuture`
+- [ ] [change `CCIO`](../ccio_refactor) **⚠**
+- [ ] Make something useful from `containers.thread` and `containers.lwt`
+  * [ ] remove random crazy stuff
+  * [ ] test `Lwt_actor` and improve it
+  * [ ] update/simplify/refactor `CCFuture`
