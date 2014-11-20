@@ -5,7 +5,7 @@ Welcome to containers! Here is the place to discuss about the library, incoming 
 where to discuss about containers:
 
 - this wikia (feel free to comment on features, etc.)
-- #containers on freenod's IRC channel
+- ##ocaml-containers on freenod's IRC channel
 
 ## Roadmap
 
