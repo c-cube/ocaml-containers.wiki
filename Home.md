@@ -2,7 +2,10 @@
 
 Welcome to containers! Here is the place to discuss about the library, incoming features, grievance, etc.
 
-Feel free to edit.
+where to discuss about containers:
+
+- this wikia (feel free to comment on features, etc.)
+- #containers on freenod's IRC channel
 
 ## Roadmap
 
