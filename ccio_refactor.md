@@ -6,5 +6,3 @@
 - [x] make a new `CCIO` in `containers`, that would be more straightforward
   (no monadic encapsulation), with `with_file_in`, etc.
   (*Also try to use `CCSequence` to deal with streams in this context*) use `Gen` instead.
-- [ ] in `containers.unix`, add `CCIO_unix` with unix-specific functions
-  (sub-process handling in particular)
