@@ -11,7 +11,7 @@ where to discuss about containers:
 
 Breaking changes are indicated with **⚠**.
 
-- [ ] [change `CCIO`](../ccio_refactor) **⚠**
+- [ ] [change `CCIO`](ccio_refactor) **⚠**
 - [ ] Make something useful from `containers.thread` and `containers.lwt`
   * [ ] remove random crazy stuff
   * [ ] test `Lwt_actor` and improve it
