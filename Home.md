@@ -13,10 +13,10 @@ where to discuss about containers:
 Breaking changes are indicated with **⚠**.
 
 - [x] [change `CCIO`](ccio_refactor) **⚠**
-- [ ] Make something useful from `containers.thread` and `containers.lwt`
-  * [ ] remove random crazy stuff
+- [x] Make something useful from `containers.thread` and `containers.lwt`
+  * [x] remove random crazy stuff
   * [ ] test `Lwt_actor` and improve it
-  * [ ] update/simplify/refactor `CCFuture`
+  * [x] update/simplify/refactor `CCFuture`
 - [ ] in `containers.unix`, add `CCIO_unix` with unix-specific functions
   (sub-process handling in particular)
 - [x] make a `containers.bigarray` with big-strings and possibly memory-mapping helpers
