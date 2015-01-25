@@ -19,4 +19,4 @@ Breaking changes are indicated with **⚠**.
   * [ ] update/simplify/refactor `CCFuture`
 - [ ] in `containers.unix`, add `CCIO_unix` with unix-specific functions
   (sub-process handling in particular)
-- [ ] make a `containers.bigarray` with big-strings and possibly memory-mapping helpers
+- [x] make a `containers.bigarray` with big-strings and possibly memory-mapping helpers
