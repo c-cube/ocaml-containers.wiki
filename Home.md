@@ -5,7 +5,7 @@ Welcome to containers! Here is the place to discuss about the library, incoming 
 where to discuss about containers:
 
 - this wiki (feel free to comment on features, etc.)
-- ##ocaml-containers on Freenode (IRC network)
+- #ocaml on Freenode (IRC network), ask `companion_cube`
 - feature requests can use [the issues](/c-cube/ocaml-containers/issues)
 
 ## Roadmap
